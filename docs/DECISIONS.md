@@ -190,3 +190,120 @@ D7 to D24 are listed there as recommendations and move here when their step is b
   checks that the uv version in the workflow still matches the laptop's. A pull
   request from a fork would get no CI run.
 - **Call:** The owner approved these choices from a table of eight on 2026-11-27.
+
+## D7. Adapters receive the HTTP client through the constructor; tests block real requests (2026-12-02)
+- **Decision:** `LeverAdapter(client, user_agent)` takes an `httpx.AsyncClient`. An
+  autouse fixture in `tests/conftest.py` replaces httpx's real transports in every
+  test, so any request that would open a connection raises instead.
+- **Why:** Constructor injection, as in Java: tests pass a client backed by
+  `httpx.MockTransport`, and production can share one client, with its timeouts and
+  connection pool, across all adapters. The guard turns the rule "tests never make
+  real network calls" into a failing test instead of a convention.
+- **Evidence:** `tests/test_network_guard.py` sends a request with a plain
+  `httpx.AsyncClient` and an `httpx.Client` and expects the guard's error. The
+  address is a reserved `.invalid` host, so a broken guard fails without reaching a
+  real server.
+- **Rejected:** A module-level client that tests patch (hidden dependency, patching
+  by import path). Blocking `socket` itself in tests: it would also block the
+  localhost database the tests use from step 7.
+- **Trade-off:** Whoever builds an adapter must pass a client. The guard covers httpx
+  only; another HTTP library would need its own guard, and none is allowed without
+  approval.
+- **Call:** Approved by the owner on 2026-12-02.
+
+## D8. Fixtures: one real response per system, trimmed (2026-12-02)
+- **Decision:** Each adapter is tested against one real response, captured once with
+  the owner's approval and trimmed to a few postings. Fields the adapter reads are
+  kept as returned, apart from shortening; fields it does not read are replaced with a
+  placeholder. Emails and phone numbers are removed. How each file was made is
+  recorded in `tests/fixtures/README.md`.
+- **Why:** A real response catches real quirks that a hand-written sample would not
+  have. The Mobileye feed showed four: a posting with no `commitment`, one with an
+  empty `descriptionPlain`, list items written as `<br>- ` inside one paragraph, and
+  `<p>` nested inside `<li>`.
+- **Evidence:** The capture on 2026-12-02 returned 175 postings and 1,154,189 bytes;
+  the committed fixture holds 6 postings in 13,616 bytes. No email address was found
+  in the full response; the phone-like numbers were Word formatting attributes.
+- **Rejected:** The full 1.1 MB response: it republishes employer text in the
+  repository. Hand-written JSON only: it tests the format I believe in, not the one
+  Lever sends.
+- **Trade-off:** The fixture is not byte-identical to production, and it ages. A
+  format change is caught in production by `FetchError` (D32), not by the tests.
+- **Call:** Approved by the owner on 2026-12-02, including the one request.
+
+## D9. The User-Agent names the project and links the public repository (2026-12-02)
+- **Decision:** Feed requests send
+  `FirstSeenBot/0.1 (+https://github.com/guypztos/FirstSeenBot)`. The contact part will
+  come from a required variable `FEED_CONTACT` once the settings loader exists
+  (step 6); until then the adapter receives the finished string.
+- **Why:** SPEC.md asks for a descriptive User-Agent with a contact. The repository is
+  public and explains what the bot does and how often it polls, so a feed operator
+  can find out who is calling and why. The `+URL` form is the convention crawlers use.
+- **Rejected:** A personal email address (it would be sent to every feed and appear
+  in their logs). A dedicated mailbox: possible later, but nothing reads it yet.
+- **Trade-off:** Contact through the repository is slower than an email.
+- **Call:** The owner chose the repository URL on 2026-12-02.
+
+## D10. HTML to text with the standard library's `html.parser`, in step 2 (2026-12-02)
+- **Decision:** `firstseen.adapters.text.html_to_text` subclasses `HTMLParser`. Block
+  tags (`li`, `p`, `br`, `div`, headings and others) start a new line; inline tags
+  (`span`, `strong`, `a`) do not; entities are decoded; empty lines are dropped. It
+  moved from step 3 to step 2.
+- **Why:** Lever's `lists` field, where requirements usually sit, is HTML only, so the
+  Lever adapter already needs it. The matching step reads requirement lines line by
+  line, so each list item must become its own line.
+- **Rejected:** BeautifulSoup or another package for one small function. Regex tag
+  stripping: it cannot tell a block tag from an inline one and breaks on `>` in
+  attributes.
+- **Trade-off:** We own the edge cases. `html.parser` never raises on broken markup,
+  so bad HTML gives odd lines rather than a failed fetch.
+- **Call:** Approved by the owner on 2026-12-02.
+
+## D16. `Posting` keeps `created_at`; requirement lines are computed, not stored (2026-12-02)
+- **Decision:** `Posting` has `created_at` (nullable, UTC) and no `requirement_lines`.
+  The matching step (step 5) picks requirement lines out of `description_text` with
+  the profile's keywords. The `postings` table gets a nullable `created_at` column in
+  step 7 and no requirement-lines column. SPEC.md's `Posting` line was changed in the
+  same commit.
+- **Why:** Which lines count as requirements depends on the profile ("semester" for
+  `student`, years of experience for `junior` later), so they are not a fact about the
+  posting. Stored lines would go stale whenever the keywords change. `created_at` is
+  a fact from the feed and costs one column.
+- **Rejected:** Keeping `requirement_lines` on `Posting` (adapters would need the
+  profile). Dropping `created_at` (the feed provides it and `/latest` can sort by it).
+- **Trade-off:** One column beyond the spec's table. Requirement lines are recomputed
+  on every match, which is cheap at this size.
+- **Call:** Approved by the owner on 2026-12-02. It was first proposed as a separate
+  D31 and folded into D16, which already covered it.
+
+## D31. Several locations are joined into one `location` string (2026-12-02)
+- **Decision:** The Lever adapter joins `categories.allLocations` with `"; "`, falls
+  back to `categories.location`, and gives `None` when neither is present.
+- **Why:** The spec has one `location` column, and the matching rule (D13) is "any
+  location in range", which a substring search over the joined string answers.
+- **Evidence:** 1 of the 175 Mobileye postings had two locations (Jerusalem and
+  Petah Tikva).
+- **Rejected:** A list of locations on `Posting` and a separate table or array column:
+  more schema for a case that is rare in the feeds checked.
+- **Trade-off:** The alert shows the joined string as is. A location name that
+  contains `"; "` would be split wrongly by anyone who splits it again.
+- **Call:** Approved by the owner on 2026-12-02.
+
+## D32. Feeds are parsed with pydantic; one malformed posting fails the whole fetch (2026-12-02)
+- **Decision:** Private pydantic models describe only the fields the adapter reads.
+  Unknown fields are ignored; a missing required field, a wrong type or invalid JSON
+  raises `FetchError` for the whole company. `pydantic` is now a declared dependency.
+- **Why:** If a malformed posting were skipped, the poll would see it as missing from
+  a successful fetch and close it, then reopen it later: a wrong closed state and a
+  possible repeat alert. Failing the fetch closes nothing (SPEC.md, "Behaviour") and
+  records the error in `poll_runs`. pydantic was already installed through FastAPI, so
+  declaring it adds no package; it only stops the code relying on FastAPI's
+  dependencies.
+- **Evidence:** `uv add pydantic` changed only the dependency lists in `uv.lock`;
+  pydantic stayed at 2.14.4. The error message includes the field path and error type
+  but not the input (`include_input=False`), so employer text does not reach the logs.
+- **Rejected:** Hand-written checks on `dict` access (more code, weaker types under
+  mypy). Skipping bad postings (wrong closures, as above).
+- **Trade-off:** One bad posting stops alerts for that whole company until the
+  adapter is fixed. That failure is visible in `/status`; a silent skip would not be.
+- **Call:** Approved by the owner on 2026-12-02.

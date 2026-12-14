@@ -85,7 +85,9 @@ One interface, one class per system:
     fetch_postings(company) -> list[Posting]
 
 `Posting` is the normalised shape: external_id, title, location, team, commitment,
-url, created_at, description_text, requirement_lines.
+url, created_at, description_text. Several locations are joined into the one
+`location` string. Requirement lines are not part of it: the profile picks them out
+of description_text (docs/DECISIONS.md, D16).
 
 - v1: Lever (global and EU hosts) and Greenhouse. Both are a single documented GET
   returning JSON.

@@ -1,0 +1,232 @@
+[
+  {
+    "additionalPlain": "Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!\n",
+    "additional": "[trimmed: not read by the adapter]",
+    "categories": {
+      "commitment": "Student",
+      "department": "R&D",
+      "location": "Jerusalem, Israel",
+      "team": "Algorithms",
+      "allLocations": [
+        "Jerusalem, Israel"
+      ]
+    },
+    "createdAt": 1785063686038,
+    "descriptionPlain": "Are you passionate about cutting-edge technology, data-driven decision-making, and making a real impact on road safety?\n",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "0ea9583a-7cee-48d2-91b7-efaa08725de2",
+    "lists": [
+      {
+        "text": "What your job will look like: ",
+        "content": "<div>\n\n<li>Your job will include a combination of classic programming and&nbsp;algorithm development.</li>\n<li>You will develop in both C++ and Python.</li>\n<li>You will need to both maintain the product and develop new features.</li>\n\n</div>"
+      },
+      {
+        "text": "All you need is:",
+        "content": "<div>\n\n<li>Studies towards a B.Sc/M.sc in Computer Science, Electrical Engineering, or a related field.</li>\n<li>Availability for at least a 60% position.&nbsp;</li>\n<li>2-3 semesters left until graduation.</li>\n\n</div>"
+      }
+    ],
+    "text": "Algorithm Developer Student",
+    "country": "IL",
+    "workplaceType": "hybrid",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "[trimmed: not read by the adapter]",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2/apply"
+  },
+  {
+    "additionalPlain": "Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!\n",
+    "additional": "[trimmed: not read by the adapter]",
+    "categories": {
+      "commitment": "Full time",
+      "department": "R&D",
+      "location": "Jerusalem, Israel",
+      "team": "Architects",
+      "allLocations": [
+        "Jerusalem, Israel",
+        "Petah Tikva, Israel"
+      ]
+    },
+    "createdAt": 1786895965944,
+    "descriptionPlain": "The Mobileye Platform Product Management team is looking for a highly driven, experienced, and dynamic Cybersecurity Product Manager, to join our team and help shape the future of ADAS and Autonomous Driving systems.\n",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "89b5d584-1a18-4087-a8ca-46172fdf9c29",
+    "lists": [
+      {
+        "text": "What will your job look like?",
+        "content": "\n<li>Serve as a Technical solution architect/product manager for ADAS and Autonomous Vehicle SW features and platforms.</li>\n<li>Work closely with the Autonomous vehicle Cybersecurity architects and ensure Cybersecurity is addressed through implementation, Validation to production.</li>\n<li>Be a key person in planning and execution of Cybersecurity activities.</li>\n"
+      },
+      {
+        "text": "All you need is:",
+        "content": "\n<li><a rel=\"noopener noreferrer\" href=\"http://b.sc/\" class=\"postings-link\">B.Sc</a>. in Computer Science or a related SW engineering field - Must (MBA - Advantage).</li>\n<li>At least 3 years in SW Architecture/Product Management role (build a roadmap and execute complex projects).</li>\n<li>At least 2 years' experience in Cybersecurity and some SW development experience.</li>\n"
+      },
+      {
+        "text": "Nice to have:",
+        "content": "<div>\n\n<li>Experience in Automotive Cybersecurity and Cybersecurity standards.</li>\n<li>Software development experience for embedded systems (e.g. Linux based systems, Real-Time software, Camera-based systems).</li>\n\n</div>"
+      }
+    ],
+    "text": "Cyber Security Solution Architect",
+    "country": "IL",
+    "workplaceType": "hybrid",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "[trimmed: not read by the adapter]",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/89b5d584-1a18-4087-a8ca-46172fdf9c29",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/89b5d584-1a18-4087-a8ca-46172fdf9c29/apply"
+  },
+  {
+    "additionalPlain": "Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!\n",
+    "additional": "[trimmed: not read by the adapter]",
+    "categories": {
+      "commitment": "Full time",
+      "department": "R&D",
+      "location": "Ramat Gan, Israel",
+      "team": "Algorithms",
+      "allLocations": [
+        "Ramat Gan, Israel"
+      ]
+    },
+    "createdAt": 1785390873178,
+    "descriptionPlain": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving.\n",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+    "lists": [
+      {
+        "text": "What will your job look like:",
+        "content": "\n<li><span data-teams=\"true\">Develop state-of-the-art localization algorithms for autonomous driving using multi-camera surround vision systems.</span></li>\n<li><span data-teams=\"true\">Design and implement deep learning models based on Transformers, Graph Neural Networks, and Convolutional Neural Networks.</span></li>\n<li><span data-teams=\"true\">Solve challenging problems involving 3D geometry, scene understanding, object matching, and spatial reasoning.</span></li>\n"
+      },
+      {
+        "text": "All you need is:",
+        "content": "\n<li>B.Sc. in Computer Science, Software Engineering, or a related field from a leading university with a<span data-teams=\"true\">&nbsp;proven record of <strong>excellence.</strong></span></li>\n<li>M.Sc. with a research thesis is an advantage.</li>\n<li>Strong programming skills in Python and C++.</li>\n"
+      }
+    ],
+    "text": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
+    "country": "IL",
+    "workplaceType": "hybrid",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "[trimmed: not read by the adapter]",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59/apply"
+  },
+  {
+    "additional": "",
+    "additionalPlain": "",
+    "categories": {
+      "department": "Sales & Business Development",
+      "location": "Shanghai, China",
+      "team": "Business Development",
+      "allLocations": [
+        "Shanghai, China"
+      ]
+    },
+    "createdAt": 1795598212214,
+    "descriptionPlain": "",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "8f1ee531-5d12-4dc9-8c70-ff99036d3b33",
+    "lists": [
+      {
+        "text": "What will your job look like:",
+        "content": "<div>\n<p dir=\"LTR\">- Facilitate regular face-to-face interactions or meetings with key clients, understanding their needs and providing solutions that align with Mobileye's capabilities. <br>- Drive new business opportunities by leveraging industry knowledge, market trends, and Mobileye's cutting edge technologies.<br>- Coordinate evaluation activities and demonstrations for customers, including product walkthrough sessions.</p>\n</div>"
+      },
+      {
+        "text": "All you need is:",
+        "content": "<div>\n<p dir=\"LTR\">- Minimum 5 years of experience in business development or senior system engineer in the ADAS/AV sector.<br>- Strong engineering understanding with ADAS/AV solutions and associated vehicle setups. <br>- Bachelor’s degree in business, engineering or a related field. - Proven track record of successfully managing complex projects and expanding client relationships.</p>\n</div>"
+      }
+    ],
+    "salaryRange": {
+      "currency": "JPY",
+      "interval": "per-month-salary",
+      "min": 0,
+      "max": 0
+    },
+    "text": "Senior Business Development Manager",
+    "country": "CN",
+    "workplaceType": "onsite",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/8f1ee531-5d12-4dc9-8c70-ff99036d3b33",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/8f1ee531-5d12-4dc9-8c70-ff99036d3b33/apply"
+  },
+  {
+    "additionalPlain": "Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!\n",
+    "additional": "[trimmed: not read by the adapter]",
+    "categories": {
+      "commitment": "Student",
+      "department": "IT & Information Security",
+      "location": "Jerusalem, Israel",
+      "team": "IT",
+      "allLocations": [
+        "Jerusalem, Israel"
+      ]
+    },
+    "createdAt": 1792487368836,
+    "descriptionPlain": "As a SOC (Security Operations Center) Analyst, you will serve as the first line of defense against cybersecurity threats.\n",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
+    "lists": [
+      {
+        "text": "What will your job look like:",
+        "content": "\n<li>Continuously monitor security systems, networks, and endpoints using SIEM, and other InfoSec tools to detect anomalies and threats.</li>\n<li>Investigate and triage security alerts to validate threats and assess their impact and fine-tune existing alerts to minimize false positives and improve accuracy.</li>\n<li>Document and track security incidents according to established procedures.</li>\n"
+      },
+      {
+        "text": "All you need is:",
+        "content": "\n<li>Student with at least four semesters remaining.</li>\n<li>Ability to work weekends and nights.</li>\n<li>Ability to provide 4 shifts per week.</li>\n"
+      },
+      {
+        "text": "Nice to have:",
+        "content": "<div>\n\n<li>Previous work experience as a SOC analyst.</li>\n<li>Hands-on experience with SIEM/SOAR and EDR tools.</li>\n<li>Technological courses and certifications in the field of cyber security.</li>\n\n</div>"
+      }
+    ],
+    "text": "SOC Analyst (Student position)",
+    "country": "IL",
+    "workplaceType": "onsite",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "[trimmed: not read by the adapter]",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c/apply"
+  },
+  {
+    "additionalPlain": "Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!\n",
+    "additional": "[trimmed: not read by the adapter]",
+    "categories": {
+      "commitment": "Full time",
+      "department": "Product & Project Management",
+      "location": "Haifa, Israel",
+      "team": "Project / Program Management",
+      "allLocations": [
+        "Haifa, Israel"
+      ]
+    },
+    "createdAt": 1773755072795,
+    "descriptionPlain": "Mobileye is seeking a highly motivated and dynamic Technical PM to join our Platform Software department and play a key role in shaping the future of autonomous driving systems.\n",
+    "description": "[trimmed: not read by the adapter]",
+    "id": "1beaa9a2-6edd-468a-a719-d2f320c7ee70",
+    "lists": [
+      {
+        "text": "What will your job look like:",
+        "content": "\n<li>Lead the end-to-end execution of project deliverables, including requirements definition, planning, execution, and delivery.</li>\n<li>Drive and participate in technical discussions, proactively remove obstacles, and act as both the unifying force within the team and the leader setting direction.</li>\n<li>Ensure timely and high-quality delivery of complex, multidisciplinary projects.</li>\n"
+      },
+      {
+        "text": "All you need is:",
+        "content": "\n<li>B.Sc. in Computer Science, Electrical Engineering, or a related Engineering/Scientific field- <strong>Must</strong>.</li>\n<li>\n<p data-start=\"19\" data-end=\"169\">8+ years of experience in technical project/program management, system engineering, or agile team leadership, with a strong technical background.</p>\n</li>\n<li>\n<p data-start=\"19\" data-end=\"169\">Solid experience in system design, architecture, and software development.</p>\n</li>\n"
+      }
+    ],
+    "text": "Technical PM",
+    "country": "IL",
+    "workplaceType": "hybrid",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "[trimmed: not read by the adapter]",
+    "descriptionBodyPlain": "[trimmed: not read by the adapter]",
+    "hostedUrl": "https://jobs.eu.lever.co/mobileye/1beaa9a2-6edd-468a-a719-d2f320c7ee70",
+    "applyUrl": "https://jobs.eu.lever.co/mobileye/1beaa9a2-6edd-468a-a719-d2f320c7ee70/apply"
+  }
+]
