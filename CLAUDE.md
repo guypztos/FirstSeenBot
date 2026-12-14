@@ -58,8 +58,9 @@ Update as soon as the real commands exist.
 - Migrate database: not available yet. Arrives with step 7 of docs/PLAN.md.
 
 ## Current status
-Source survey done (see the appendix in SPEC.md). Steps 0 to 3 of docs/PLAN.md are
-built: skeleton, CI, the `Posting` model, and the Lever and Greenhouse adapters with
-lookup by system. Next is step 4 (load and validate `sources.yaml`). Follow
+Source survey done (see the appendix in SPEC.md). Steps 0 to 4 of docs/PLAN.md are
+built: skeleton, CI, the `Posting` model, the Lever and Greenhouse adapters with
+lookup by system, and the `sources.toml` loader. Next is step 5 (the `student`
+profile in `profiles.toml` and the pure matching functions). Follow
 docs/PLAN.md in order, one step per commit, and confirm each step's open decisions
 (the table in docs/PLAN.md) before building it.

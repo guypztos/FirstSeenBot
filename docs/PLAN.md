@@ -11,8 +11,8 @@ in [SPEC.md](../SPEC.md). Decisions already made are in [DECISIONS.md](DECISIONS
 | x | 1 | CI: GitHub Actions runs `make check` on push | first green run after a push |
 | x | 2 | `Posting` model, Lever adapter (global and EU hosts), HTML list items to plain text. One approved request to capture the Mobileye fixture | field mapping, EU host chosen, User-Agent sent, list items become lines, HTML entities decoded, non-200, bad JSON, wrong shape and network errors raise `FetchError` |
 | x | 3 | Greenhouse adapter, reusing the step 2 HTML helper for its `content` field, adapter lookup by system, emails and phone numbers removed from descriptions. One approved request for one board | same set, plus the escaped HTML in `content` becomes lines, `meta.total` checked, contacts redacted, a `System` without an adapter fails mypy |
-|   | 4 | Load and validate `sources.yaml` | real file loads 18 active entries, unknown system and duplicates rejected |
-|   | 5 | `student` profile in `profiles.yaml`, pure matching functions | table-driven: "Full time" with Student in title, Hebrew title, Haifa marked far, "Internal Auditor" not a match, excluded title |
+| x | 4 | Load and validate `sources.toml`, which replaces `sources.yaml` (D12) | real file loads 18 active entries in file order; an inactive entry is validated but left out; unknown system, missing or unknown key, non-boolean `active`, bad slug, blank name, empty list and duplicates rejected with file, entry and field; a TOML syntax error gives its line and column |
+|   | 5 | `student` profile in `profiles.toml`, pure matching functions | table-driven: "Full time" with Student in title, Hebrew title, Haifa marked far, "Internal Auditor" not a match, excluded title |
 |   | 6 | Settings and JSON logging | missing secret fails at startup, log line is valid JSON |
 |   | 7 | Four tables, first Alembic migration, `make migrate`. `make check` starts the database from here, and CI gets a Postgres service | upgrade, downgrade, upgrade on an empty database; both unique constraints hold |
 |   | 8 | Company sync, posting upsert, closed and reopened detection | new, repeated, closed, reopened |
@@ -34,7 +34,7 @@ approval first.
 | fastapi, uvicorn, httpx | web framework, server, HTTP client | 0 (installed) |
 | dev: ruff, mypy, pytest, pytest-cov, anyio | quality gates and async tests | 0 (installed) |
 | pydantic (already installed through FastAPI) | parse feed JSON (D32) | 2 (declared) |
-| pyyaml, dev: types-pyyaml | read `sources.yaml` and `profiles.yaml` | 4 |
+| ~~pyyaml, dev: types-pyyaml~~ | no longer needed: D12 chose TOML, which the standard library reads | 4 (dropped) |
 | pydantic-settings | typed config from environment variables | 6 |
 | sqlalchemy[asyncio], psycopg[binary], alembic | ORM, Postgres driver, migrations | 7 |
 
@@ -45,11 +45,10 @@ is then recorded in [DECISIONS.md](DECISIONS.md) in the same commit as the code.
 
 | ID | Step | Recommendation | Trade-off and rejected alternative |
 |---|---|---|---|
-| D12 | 4 | PyYAML `safe_load`, then validate with a pydantic model | Rejected switching to TOML (parser is built in) because the spec and the file are YAML |
 | D13 | 5 | Whole-word match for English keywords, substring for Hebrew; a posting with several locations matches if any is in range; unknown location alerts with "location unclear" | More alerts to judge by hand, fewer missed roles. The owner supplies the "and nearby" towns |
 | D14 | 7 | psycopg 3 as the driver | One driver for the async app and for Alembic, and one setting makes it work with Neon's pooled URL. Rejected asyncpg: faster and the tutorial default, but needs an async Alembic setup and two workarounds for the pooler |
 | D15 | 7 | Database tests run on the real local Postgres; each test rolls back; a guard refuses any host but localhost | `make check` needs Docker running from step 7. Rejected SQLite: it lacks the Postgres `ON CONFLICT` upsert, so tests would not prove the real query |
-| D17 | 8 | `sources.yaml` is the source of truth, synced into `companies` at the start of each poll; removed entries become inactive, never deleted | A little work per poll. Rejected a migration per company change |
+| D17 | 8 | `sources.toml` is the source of truth, synced into `companies` at the start of each poll; removed entries become inactive, never deleted | A little work per poll. Rejected a migration per company change |
 | D18 | 9 | Hourly limit enforced in code from `poll_runs`, counting failed attempts too | A manual call or a wrong schedule cannot break the rule. Also applies in local development |
 | D19 | 9 | A refusal (401, 403, 429) suspends that company until the owner resumes it by hand | Matches "stop polling it". Resuming is a documented one-line SQL command. Alternative: timed back-off that retries by itself |
 | D20 | 9 | Poll companies one after another inside the request | 17 of 18 share the Greenhouse host, so this is the polite option, and Cloud Run only guarantees CPU while a request is open. Rejected parallel fetches and background tasks |

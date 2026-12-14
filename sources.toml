@@ -6,98 +6,118 @@
 #         greenhouse -> https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true
 #
 # Every entry below returned Israeli listings on 2026-11-23 or 2026-11-24.
+#
+# Each [[sources]] block adds one entry to the "sources" list. firstseen/sources.py
+# checks the rules when the file is loaded (docs/DECISIONS.md, D12).
 
-sources:
-  - name: Mobileye
-    system: lever_eu
-    slug: mobileye
-    active: true
+[[sources]]
+name = "Mobileye"
+system = "lever_eu"
+slug = "mobileye"
+active = true
 
-  - name: NICE
-    system: greenhouse
-    slug: nice
-    active: true
+[[sources]]
+name = "NICE"
+system = "greenhouse"
+slug = "nice"
+active = true
 
-  - name: Taboola
-    system: greenhouse
-    slug: taboola
-    active: true
+[[sources]]
+name = "Taboola"
+system = "greenhouse"
+slug = "taboola"
+active = true
 
-  - name: AppsFlyer
-    system: greenhouse
-    slug: appsflyer
-    active: true
+[[sources]]
+name = "AppsFlyer"
+system = "greenhouse"
+slug = "appsflyer"
+active = true
 
-  - name: Similarweb
-    system: greenhouse
-    slug: similarweb
-    active: true
+[[sources]]
+name = "Similarweb"
+system = "greenhouse"
+slug = "similarweb"
+active = true
 
-  - name: Riskified
-    system: greenhouse
-    slug: riskified
-    active: true
+[[sources]]
+name = "Riskified"
+system = "greenhouse"
+slug = "riskified"
+active = true
 
-  - name: JFrog
-    system: greenhouse
-    slug: jfrog
-    active: true
+[[sources]]
+name = "JFrog"
+system = "greenhouse"
+slug = "jfrog"
+active = true
 
-  - name: Gong
-    system: greenhouse
-    slug: gongio
-    active: true
+[[sources]]
+name = "Gong"
+system = "greenhouse"
+slug = "gongio"
+active = true
 
-  - name: Payoneer
-    system: greenhouse
-    slug: payoneer
-    active: true
+[[sources]]
+name = "Payoneer"
+system = "greenhouse"
+slug = "payoneer"
+active = true
 
-  - name: Lightricks
-    system: greenhouse
-    slug: lightricks
-    active: true
+[[sources]]
+name = "Lightricks"
+system = "greenhouse"
+slug = "lightricks"
+active = true
 
-  - name: MyHeritage
-    system: greenhouse
-    slug: myheritage
-    active: true
+[[sources]]
+name = "MyHeritage"
+system = "greenhouse"
+slug = "myheritage"
+active = true
 
-  # Cyber companies
-  - name: Wiz
-    system: greenhouse
-    slug: wizinc
-    active: true
+# Cyber companies
+[[sources]]
+name = "Wiz"
+system = "greenhouse"
+slug = "wizinc"
+active = true
 
-  - name: Cato Networks
-    system: greenhouse
-    slug: catonetworks
-    active: true
+[[sources]]
+name = "Cato Networks"
+system = "greenhouse"
+slug = "catonetworks"
+active = true
 
-  - name: SentinelOne
-    system: greenhouse
-    slug: sentinellabs
-    active: true
+[[sources]]
+name = "SentinelOne"
+system = "greenhouse"
+slug = "sentinellabs"
+active = true
 
-  - name: Orca Security
-    system: greenhouse
-    slug: orcasecurity
-    active: true
+[[sources]]
+name = "Orca Security"
+system = "greenhouse"
+slug = "orcasecurity"
+active = true
 
-  - name: Axonius
-    system: greenhouse
-    slug: axonius
-    active: true
+[[sources]]
+name = "Axonius"
+system = "greenhouse"
+slug = "axonius"
+active = true
 
-  - name: Torq
-    system: greenhouse
-    slug: torq
-    active: true
+[[sources]]
+name = "Torq"
+system = "greenhouse"
+slug = "torq"
+active = true
 
-  - name: Transmit Security
-    system: greenhouse
-    slug: transmitsecurity
-    active: true
+[[sources]]
+name = "Transmit Security"
+system = "greenhouse"
+slug = "transmitsecurity"
+active = true
 
 # ---------------------------------------------------------------------------
 # NOT polled by the bot. Kept here so nobody re-checks them or adds them by

@@ -14,8 +14,8 @@ posting.
 ## Status
 
 The service answers `GET /health` and nothing else yet. The Lever and Greenhouse
-adapters can fetch and normalise a board, but nothing calls them yet: no feed is
-polled and no message is sent.
+adapters can fetch and normalise a board, and `sources.toml` is loaded and validated,
+but nothing calls them yet: no feed is polled and no message is sent.
 
 ## Requirements
 
@@ -59,7 +59,7 @@ tests/fixtures/  trimmed real feed responses, with a README on how each was made
 docs/            plan and design decisions
 .github/         the CI workflow
 compose.yaml     local Postgres only
-sources.yaml     the companies the bot polls
+sources.toml     the companies the bot polls
 ```
 
 ## Configuration

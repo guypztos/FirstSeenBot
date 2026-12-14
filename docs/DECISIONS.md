@@ -417,3 +417,55 @@ D7 to D24 are listed there as recommendations and move here when their step is b
   in `/status`. Trimmed fixtures must keep `meta.total` equal to their job count.
 - **Call:** Approved by the owner on 2026-12-14, on condition that the captured
   response showed the two numbers matching. It did.
+
+## D12. `sources.toml`, read with `tomllib` and validated strictly with pydantic (2026-12-14)
+- **Decision:** The companies the bot polls are listed in `sources.toml`, which replaces
+  `sources.yaml`. `firstseen.sources.load_sources(path)` reads it with the standard
+  library's `tomllib`, validates it with private pydantic models and returns the active
+  companies in file order. The profiles file in step 5 is `profiles.toml`, for the same
+  reasons. The rules:
+  - `sources` holds at least one entry. Each entry has four required keys: `name` (not
+    blank), `system` (a `System` value), `slug` (lowercase letters, digits and hyphens
+    only, because it goes into a URL path) and `active` (`StrictBool`).
+  - An unknown key is rejected (`extra="forbid"`), at the top level and in each entry.
+    This is the opposite of D32: the feeds belong to others, this file is ours.
+  - No two entries share a (system, slug) pair, or a name compared with `casefold()`.
+    The same slug on two systems is allowed.
+  - Inactive entries are validated too, but not returned.
+  - Any problem raises `SourcesError`, with one line per problem naming the file, the
+    entry (counted from 1, with its name) and the field. A TOML syntax error gives its
+    line and column. A missing file raises Python's own `FileNotFoundError`.
+- **Why:**
+  - Fewer moving parts: `tomllib` has been in the standard library since Python 3.11,
+    while YAML needs `pyyaml` and, for mypy, `types-pyyaml`.
+  - Earlier, clearer errors: a typo such as an unquoted value fails while the file is
+    parsed, with a line and column, before validation starts.
+  - The validation itself is the same in either format: pydantic checks the parsed data
+    whichever parser produced it.
+- **Evidence:**
+  - The 18 entries parsed from the new file are equal to the 18 in the committed
+    `sources.yaml`, in the same order, and every comment line was kept. This was
+    checked with a one-off script that is not committed.
+  - `tomllib` reports `slug = acme` as "Invalid value (at line 4, column 8)". A test
+    pins the whole message.
+  - In lax mode pydantic read `"yes"` as `True`; `StrictBool` rejects it with
+    `bool_type`. Strict mode on the whole model also rejected the string `"greenhouse"`
+    as a `System`, so only `active` is strict.
+  - Every key is required, so a typo already fails as a missing key. `extra="forbid"`
+    adds a line that names the typo itself (`activ: Extra inputs are not permitted`).
+- **Rejected:** PyYAML's `safe_load`, the earlier recommendation: two packages, an unsafe
+  `yaml.load` to avoid, and YAML 1.1 reads an unquoted `no` as `False`. Hand-written
+  checks instead of pydantic: more code, and pydantic reports every field error at once
+  with its location. Strict mode on the whole model: it rejects `System` values given
+  as strings.
+- **Trade-off:**
+  - A one-off rewrite of the file, and slightly wordier editing: every string is
+    quoted and each entry starts with `[[sources]]`.
+  - `tomllib` can only read, which is enough because the bot never writes the file. A
+    later multi-user version would keep each user's preferences in the database, so
+    the config files stay read-only.
+  - The messages reuse pydantic's wording, which an upgrade can change. The tests pin
+    whole lines, so such a change fails a test instead of going unnoticed.
+  - A repeated entry is reported only once every field is valid, and only the first one.
+- **Call:** The owner chose TOML on 2026-12-14 over the earlier PyYAML recommendation,
+  and approved the validation rules the same day.

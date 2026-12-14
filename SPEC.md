@@ -34,7 +34,7 @@ The host in a company's job-page URL identifies its system:
 | jobs.apple.com                                  | custom     | Terms prohibit scraping. Stays out       |
 | anything else                                   | custom     | Not until a feed and its terms are confirmed |
 
-### Initial sources.yaml (18 companies, all confirmed live)
+### Initial sources.toml (18 companies, all confirmed live)
 - lever_eu: mobileye
 - greenhouse: taboola, appsflyer, wizinc, similarweb, riskified, nice, jfrog,
   gongio, payoneer, catonetworks, sentinellabs, lightricks, myheritage, orcasecurity,

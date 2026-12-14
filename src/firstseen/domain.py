@@ -14,7 +14,7 @@ class System(StrEnum):
     """The careers system a company posts on. Picks the adapter and, for Lever, the host.
 
     A ``StrEnum`` member is also a real ``str``, so ``System("lever_eu")`` parses the
-    value from ``sources.yaml`` and the member compares equal to that string.
+    value from ``sources.toml`` and the member compares equal to that string.
     """
 
     LEVER = "lever"
@@ -27,7 +27,7 @@ class System(StrEnum):
 # and assigning a misspelled attribute fails instead of silently adding one.
 @dataclass(frozen=True, slots=True)
 class Company:
-    """A company the bot polls, as configured in ``sources.yaml``."""
+    """A company the bot polls, as configured in ``sources.toml``."""
 
     name: str
     system: System
