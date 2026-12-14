@@ -173,6 +173,14 @@ async def test_optional_fields_may_be_missing() -> None:
     )
 
 
+async def test_contacts_in_the_description_are_redacted() -> None:
+    raw = _minimal_posting(descriptionPlain="Questions? jobs@example.com or 050-123-4567.")
+
+    [posting] = await _fetch(lambda request: httpx.Response(200, json=[raw]))
+
+    assert posting.description_text == "Questions? [email removed] or [phone removed]."
+
+
 async def test_primary_location_is_used_when_all_locations_is_absent() -> None:
     raw = _minimal_posting(categories={"location": "Tel Aviv, Israel"})
 

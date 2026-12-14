@@ -1,8 +1,8 @@
-"""Turn feed HTML into plain text, one line per block, using only the standard library.
+"""Turn feed HTML into plain text, one line per block, and remove contact details.
 
 Lines matter: the matching step picks requirement lines (for example "2-3 semesters
 left until graduation") out of the text line by line, so each list item and paragraph
-must end up on its own line.
+must end up on its own line. Only the standard library is used.
 """
 
 import re
@@ -44,6 +44,16 @@ _BLOCK_TAGS = frozenset(
 # decodes to, so it is collapsed like any other space.
 _WHITESPACE = re.compile(r"\s+")
 
+# Local part, "@", then a domain with at least one dot.
+_EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+
+# "+" and 8-15 digits (international), or "0" and 8-9 more digits (Israeli landline
+# and mobile), with at most one space, dot or dash between two digits. The lookbehind
+# and lookahead stop a match from starting or ending inside a longer word or number,
+# so "ISO 27001", "2026" and "01.01.2027" (a 0 and only 7 digits) are left alone.
+# A newline is not a separator, so a match never spans two lines.
+_PHONE = re.compile(r"(?<![\w+])(?:\+\d(?:[ .-]?\d){7,14}|0(?:[ .-]?\d){8,9})(?!\w)")
+
 
 class _TextExtractor(HTMLParser):
     """Collects text, writing a newline at each block tag."""
@@ -82,3 +92,13 @@ def clean_text(text: str) -> str:
     """Collapse whitespace inside each line, trim each line, and drop empty lines."""
     lines = (_WHITESPACE.sub(" ", line).strip() for line in text.splitlines())
     return "\n".join(line for line in lines if line)
+
+
+def redact_contacts(text: str) -> str:
+    """Replace email addresses and phone numbers with a marker (docs/DECISIONS.md, D11).
+
+    Emails go first, so digits inside an address cannot be taken for a phone number.
+    Names are not detected: a recruiter's name in free text stays (a known limit).
+    """
+    text = _EMAIL.sub("[email removed]", text)
+    return _PHONE.sub("[phone removed]", text)

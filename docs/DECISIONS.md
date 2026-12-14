@@ -307,3 +307,113 @@ D7 to D24 are listed there as recommendations and move here when their step is b
 - **Trade-off:** One bad posting stops alerts for that whole company until the
   adapter is fixed. That failure is visible in `/status`; a silent skip would not be.
 - **Call:** Approved by the owner on 2026-12-02.
+
+## D11. Emails and phone numbers are removed from descriptions in the adapters (2026-12-14)
+- **Decision:** `firstseen.adapters.text.redact_contacts` replaces email addresses with
+  `[email removed]` and phone numbers with `[phone removed]`. Both adapters apply it to
+  `description_text` before they return a `Posting`. A phone number is `+` and 8 to 15
+  digits, or `0` and 8 or 9 more digits, with at most one space, dot or dash between
+  two digits.
+- **Why:** SPEC.md forbids storing recruiters' emails and phone numbers. Removing them
+  in the adapter means no later step (storage, logs, alerts) ever holds them. The
+  phone rule fits Israeli numbers (9 or 10 digits starting with 0) and international
+  ones. The text the matching step needs ("2-3 semesters", "8+ years", "ISO 27001",
+  "60%", "01.01.2027") does not fit it, and tests pin both lists.
+- **Evidence:** All 156 NICE descriptions captured on 2026-12-14 (D33) went through
+  the adapter offline. One recruiter email was replaced, no email remained, no phone
+  number was found, and nothing else was replaced. The same response held hiring
+  managers' names and emails in `metadata`, which the adapter does not read. One
+  description names a manager in a "Reporting into:" line, and that name stays.
+- **Rejected:** One call in the poll service (step 9) instead of one per adapter: a
+  single call site, but every `Posting` would carry contacts until then. A phone
+  number library: a new dependency for one pattern.
+- **Trade-off:** Known limits, each pinned by a test: names are not detected, and a
+  number written with brackets ("+1 (555) 123-4567") or broken across lines is missed.
+  A long ID that starts with 0 could be removed by mistake. Each new adapter must call
+  the function; each adapter's tests check that it does.
+- **Call:** Approved by the owner on 2026-12-14.
+
+## D33. Greenhouse field mapping; adapters share request code through functions (2026-12-14)
+- **Decision:** `GreenhouseAdapter` maps a job to `Posting` as follows:
+
+  | `Posting` field | Taken from |
+  |---|---|
+  | `external_id` | `str(id)` |
+  | `title` | `title`, with surrounding whitespace removed |
+  | `location` | `location.name`, else the office names joined with `"; "`, else `None` |
+  | `team` | the department names joined with `"; "` |
+  | `url` | `absolute_url` |
+  | `created_at` | `first_published`, converted to UTC |
+  | `commitment` | always `None` |
+  | `description_text` | `content`, unescaped once, then `html_to_text`, then D11 |
+
+  The request, the status check and the parsing that both adapters need moved out of
+  `lever.py` into two functions in `adapters/http.py`: `get_feed` and `validate_feed`.
+- **Why:**
+  - `location.name` is the text the job page shows. In the NICE response it differed
+    from the office names in 22 of 156 jobs, and it was always the more precise one.
+    For example, it read "Germany - Berlin; Germany - Düsseldorf" where the office was
+    "Germany", or "USA - Remote" where the office was in Hoboken.
+  - `first_published`, never `updated_at`: an edit to an old job must not make it look
+    new. The two differed in 131 of the 156 jobs.
+  - The Job Board API has no employment-type field, so on Greenhouse a student role is
+    found by its title only. SPEC.md now says so.
+  - `content` is HTML that has been HTML-escaped once more (`&lt;p&gt;`). Unescaping
+    once gives back the HTML, and `html_to_text` then decodes the HTML's own entities.
+    Decoding both layers at once would turn the text "&lt;b&gt;" into a tag. A test
+    pins this.
+  - The two adapters had the same request, status check and error wrapping, word for
+    word. With plain functions, each adapter still reads from top to bottom in one file.
+- **Evidence:** One request on 2026-12-14 at 13:32 UTC returned HTTP 200 with
+  2,867,136 bytes and 156 jobs. Every job had escaped HTML in `content` with no raw
+  tag, a `first_published` with a UTC offset, an integer `id` and one department. The
+  Lever tests passed unedited after the move to `http.py`.
+- **Rejected:** A base class with a template method (an inherited `fetch_postings`
+  calling steps that subclasses override). This is the usual Java design, but each
+  adapter would then be read across two files, and a system with another flow
+  (a POST, or pagination) would not fit its steps. Offices before `location.name`:
+  structured, but less precise in the data. `updated_at` as a fallback for
+  `created_at`.
+- **Trade-off:**
+  - Greenhouse roles cannot match on commitment.
+  - `location.name` is free text written by each company. NICE writes "Israel -
+    Raanana" without the apostrophe, so the matching step (D13) must allow for
+    spellings like that.
+  - The Greenhouse EU API host is not supported. NICE's job pages are on
+    `boards.eu.greenhouse.io`, but its feed is served by the global API.
+- **Call:** Approved by the owner on 2026-12-14. `validate_feed` was added to the
+  approved design in the build plan, which the owner approved the same day.
+
+## D34. Adapter lookup with `match` and `assert_never` (2026-12-14)
+- **Decision:** `firstseen.adapters.adapter_for(system, client, user_agent)` picks the
+  adapter with a `match` statement whose last case calls `typing.assert_never`. The
+  `lever` and `lever_eu` systems share `LeverAdapter`.
+- **Why:** mypy narrows the enum case by case. A member with no case reaches
+  `assert_never`, which accepts only the type `Never`, so the type check fails before
+  any test runs. The step that adds a system (Ashby, in version two) cannot forget
+  its adapter.
+- **Evidence:** With a temporary member `ASHBY = "ashby"` in `System`, mypy reported
+  `src/firstseen/adapters/__init__.py:28: error: Argument 1 to "assert_never" has
+  incompatible type "Literal[System.ASHBY]"; expected "Never"  [arg-type]`. The
+  member was then removed.
+- **Rejected:** A dict from system to adapter class. It is shorter, but a missing key
+  shows up only when that system is first polled, as a `KeyError` at run time.
+- **Trade-off:** Adding a system means editing one more place besides the new adapter
+  class. The guarantee depends on mypy, which CI runs on every push (D30).
+- **Call:** Approved by the owner on 2026-12-14.
+
+## D35. A Greenhouse board whose `meta.total` disagrees with its jobs is a failed fetch (2026-12-14)
+- **Decision:** `GreenhouseAdapter` raises `FetchError` when `meta.total` differs from
+  the number of jobs in the response.
+- **Why:** A cut-off response would otherwise look like a complete board with fewer
+  jobs. The poll would close the missing ones (SPEC.md, "Behaviour") and later reopen
+  them, possibly sending a repeat alert. A failed fetch closes nothing.
+- **Evidence:** The NICE response had `meta.total` 156 and 156 jobs. The approval
+  depended on this. The trimmed fixture's total was set to the 5 jobs it keeps.
+- **Rejected:** Ignoring `meta`, which gives no protection against a partial list.
+  Logging a warning only, in which case the poll would still close the missing jobs.
+- **Trade-off:** If Greenhouse ever counts differently, for example by paginating,
+  every Greenhouse company fails until the adapter changes. That failure is visible
+  in `/status`. Trimmed fixtures must keep `meta.total` equal to their job count.
+- **Call:** Approved by the owner on 2026-12-14, on condition that the captured
+  response showed the two numbers matching. It did.

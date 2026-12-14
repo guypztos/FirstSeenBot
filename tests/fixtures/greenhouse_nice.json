@@ -1,0 +1,244 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://boards.eu.greenhouse.io/nice/jobs/5049440101?gh_jid=5049440101",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4657171101,
+      "location": {
+        "name": "Israel - Raanana"
+      },
+      "metadata": "[trimmed: not read by the adapter]",
+      "id": 5049440101,
+      "updated_at": "2026-12-09T09:47:09-05:00",
+      "requisition_id": "12087",
+      "title": "AI Product Owner",
+      "company_name": "NICE",
+      "first_published": "2026-12-01T07:59:30-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;So, what’s the role all about?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are seeking a AI Product Owner to own and drive end-to-end internal AI initiatives and roadmap across NiCE, turning AI from experimentation into measurable productivity gains.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;How will you make an impact? &amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;You will own the full lifecycle of cross-functional AI initiatives: from opportunity framing through delivery, adoption, and measured outcomes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Project Ownership &amp;amp; Accountability&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own the full lifecycle of cross-functional AI initiatives, from opportunity framing through production rollout, adoption, and measured impact&lt;/li&gt;\n&lt;li&gt;Act as the single accountable owner for each AI transformation solution, with dedicated focus and clear lines of accountability&lt;/li&gt;\n&lt;li&gt;Drive concrete outcomes even when the solution is evolving or exploratory at the start; manage risks, dependencies, and stakeholder alignment proactively&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Business Process Leadership&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Analyze business processes deeply; identify where AI agents can automate, accelerate, or rethink existing work&lt;/li&gt;\n&lt;li&gt;Translate business needs into actionable AI initiatives with clear scope, success metrics, owners, and timelines&lt;/li&gt;\n&lt;li&gt;Partner with Finance, HR, IT, Sales, and other functions to redesign processes around agent-driven automation&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Outcomes &amp;amp; Impact&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Partner with the AI analysts to define and report measurable impact: hours saved, cycle-time reduction, deflection, adoption, and ROI&lt;/li&gt;\n&lt;li&gt;Ensure every initiative reaches production with documented handover to operations and ongoing ownership&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Have you got what it takes?&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor’s degree in Industrial Engineering, Information Systems or a related field&lt;/li&gt;\n&lt;li&gt;5+ years of experience as a technical project manager/product manager with proven business analysis capabilities, of which at least 1 year was hands-on with AI projects&lt;/li&gt;\n&lt;li&gt;Familiarity with Anthropic Claude, Microsoft Copilot Studio, or similar agent platforms&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Skills &amp;amp; Competencies:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Analyst + PM hybrid: strong business process analysis combined with product leadership - able to map a process end-to-end and drive its transformation&lt;/li&gt;\n&lt;li&gt;Comfort leading initiatives where the solution is evolving; able to drive toward concrete outcomes under ambiguity&lt;/li&gt;\n&lt;li&gt;Strong stakeholder management across business and technology functions, up to executive level&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s in it for you?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join an ever-growing, market disrupting, global company where the teams – comprised of the best of the best – work in a fast-paced, collaborative, and creative environment!&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Enjoy NICE-FLEX!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At NICE, we work according to the NICE-FLEX hybrid model, which enables maximum flexibility: 2 days working from the office and 3 days of remote work, each week.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Requisition ID:&lt;/strong&gt;&amp;nbsp;12087&lt;br&gt;&lt;strong&gt;Reporting into:&lt;/strong&gt; Vice President, Internal AI Strategy &amp;amp; Enablement&lt;br&gt;&lt;strong&gt;Role Type:&lt;/strong&gt;&amp;nbsp;IC&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;About NiCE &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 4060479101,
+          "name": "GCO - IT",
+          "child_ids": [],
+          "parent_id": 4016399101
+        }
+      ],
+      "offices": [
+        {
+          "id": 4005087101,
+          "name": "Israel - Raanana",
+          "location": "Israel - Raanana",
+          "child_ids": [],
+          "parent_id": 4005050101
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://boards.eu.greenhouse.io/nice/jobs/5056262101?gh_jid=5056262101",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4660112101,
+      "location": {
+        "name": "Israel - Raanana"
+      },
+      "metadata": "[trimmed: not read by the adapter]",
+      "id": 5056262101,
+      "updated_at": "2026-12-13T08:52:45-05:00",
+      "requisition_id": "12097",
+      "title": "Application Security Lead ",
+      "company_name": "NICE",
+      "first_published": "2026-12-02T04:34:40-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;So,&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;what’s&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;&amp;nbsp;t&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;he&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;r&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;ole&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;header&quot;&gt;all about?&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559739&amp;quot;:0,&amp;quot;335559740&amp;quot;:240,&amp;quot;469777462&amp;quot;:[4680,9360],&amp;quot;469777927&amp;quot;:[0,0],&amp;quot;469777928&amp;quot;:[3,4]}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;NiCE Actimize is looking for an experienced Application Security Lead to lead and continuously mature our Application Security program across our product and engineering organization.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The Application Security Manager will be responsible for establishing, governing, and driving secure software development practices throughout the product lifecycle.&lt;/p&gt;\n&lt;p&gt;The position owns key elements of the Application Security program, including Secure SDLC, threat modeling, application security testing, penetration testing, vulnerability management, security release gates, secure development training, and the Security Champions program.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;How will you make an impact?&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li class=&quot;x_xparagraph&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Lead and continuously improve the &lt;strong&gt;NiCE Actimize Application Security and Secure SDLC program&lt;/strong&gt;&amp;nbsp;across R&amp;amp;D.&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li class=&quot;x_xparagraph&quot;&gt;Define, maintain, and enforce application security policies, standards, processes, security requirements, and release criteria.&amp;nbsp;&lt;/li&gt;\n&lt;li class=&quot;x_xparagraph&quot;&gt;Embed security throughout the development lifecycle, including requirements, architecture and design, development, verification, release, and post-release activities. Lead the&amp;nbsp;&lt;strong&gt;Security Champions program&lt;/strong&gt;, building security expertise and ownership within engineering teams.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;Have&amp;nbsp;you got&amp;nbsp;what it takes?&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;6+ years of experience in Application Security, Product Security, Software Engineering, DevSecOps, or related security roles.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;3+ years of technical leadership or management experience in Application Security or Product Security.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Bachelor&#39;s degree in Computer Science, Cybersecurity, Software Engineering, or a related discipline.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:true,&amp;quot;134233118&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335557856&amp;quot;:16777215,&amp;quot;335559685&amp;quot;:375,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&lt;strong&gt;You will have an advantage if you also have:&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience securing enterprise SaaS products, particularly platforms serving financial institutions.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience with NIST SSDF, ISO 27001, SOC 2, and software security requirements in regulated environments.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience with AI application security, including OWASP guidance for LLM and agentic applications.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What’s in it for you?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join an ever-growing, market-disrupting, global company where the teams – comprised of the best of the best – work in a fast-paced, collaborative, and creative environment!&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Enjoy NiCE-FLEX!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At NiCE, we work according to the NiCE-FLEX hybrid model, which enables maximum flexibility: 2 days working from the office and 3 days of remote work, each week.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Requisition ID:&lt;/strong&gt; 12097&lt;br&gt;&lt;strong&gt;Reporting into:&lt;/strong&gt; Senior Director, Engineering, Actimize&lt;br&gt;&lt;strong&gt;Role Type:&lt;/strong&gt; Individual Contributor&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About NICE Actimize: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;NICE Actimize is the largest and broadest provider of financial crime, risk and compliance solutions for regional and global financial institutions, as well as government regulators.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;About NiCE &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 4012248101,
+          "name": "Actimize - Engineering",
+          "child_ids": [
+            4021469101
+          ],
+          "parent_id": 4012238101
+        }
+      ],
+      "offices": [
+        {
+          "id": 4005087101,
+          "name": "Israel - Raanana",
+          "location": "Israel - Raanana",
+          "child_ids": [],
+          "parent_id": 4005050101
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://boards.eu.greenhouse.io/nice/jobs/5056086101?gh_jid=5056086101",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4660025101,
+      "location": {
+        "name": "Israel - Raanana"
+      },
+      "metadata": "[trimmed: not read by the adapter]",
+      "id": 5056086101,
+      "updated_at": "2026-12-03T08:04:14-05:00",
+      "requisition_id": "12096",
+      "title": "Data Scientist",
+      "company_name": "NICE",
+      "first_published": "2026-12-02T06:57:54-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;So, what’s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;div class=&quot;cw-property-281 cw-subtitle-280&quot; data-log-name=&quot;JobTitle&quot;&gt;\n&lt;p&gt;As a senior AI&amp;amp;ML Researcher in our Workforce Management group, you will be part of a cross-sectional team working at the intersection of machine learning, agentic AI, ML-Ops and Operations Research.&lt;/p&gt;\n&lt;/div&gt;\n&lt;p&gt;&lt;strong&gt;How will you make an impact? &lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Developing end-to-end ML systems, tailored to specific project needs, to train and serve production-level models in a high-stakes environment.&lt;/li&gt;\n&lt;li&gt;Deploying agentic AI systems to customers in production, improving existing solutions or creating new services from scratch.&lt;/li&gt;\n&lt;li&gt;Designing and building agentic AI flows - tool use, multi-step reasoning, and orchestration.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Have you got what it takes?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience as an applied researcher or research engineer.&lt;/li&gt;\n&lt;li&gt;Hands-on experience designing and building agentic AI flows.&lt;/li&gt;\n&lt;li&gt;Experience with Strands, Langraph, Langchain for building agentic flows.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;You will have an advantage if you also have:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;MSc in Computer Science or an equivalent engineering field.&lt;/li&gt;\n&lt;li&gt;Experience with HuggingFace and open source models.&lt;/li&gt;\n&lt;li&gt;Containerization with Docker.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s in it for you?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join an ever-growing, market-disrupting, global company where the teams – comprised of the best of the best – work in a fast-paced, collaborative, and creative environment!&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Enjoy NiCE-FLEX! &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Requisition ID: &lt;/strong&gt;12096&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Reporting into: &lt;/strong&gt;Group Lead, Data Science, CX&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Role Type: &lt;/strong&gt;Individual Contributor&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;About NiCE &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 4012321101,
+          "name": "CX - R&D Engineering",
+          "child_ids": [],
+          "parent_id": 4012244101
+        }
+      ],
+      "offices": [
+        {
+          "id": 4005087101,
+          "name": "Israel - Raanana",
+          "location": "Israel - Raanana",
+          "child_ids": [],
+          "parent_id": 4005050101
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://boards.eu.greenhouse.io/nice/jobs/4940747101?gh_jid=4940747101",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4506829101,
+      "location": {
+        "name": "Germany - Berlin; Germany - Düsseldorf"
+      },
+      "metadata": "[trimmed: not read by the adapter]",
+      "id": 4940747101,
+      "updated_at": "2026-11-24T09:31:07-05:00",
+      "requisition_id": "11563",
+      "title": "Senior AI Product Engineer",
+      "company_name": "NICE",
+      "first_published": "2026-08-03T06:16:33-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;The Team&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559738&amp;quot;:280,&amp;quot;335559739&amp;quot;:140}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;We hire for product mindset and builder mentality. Everyone on the team takes ideas from zero to working software, shows them to real users, and argues from evidence.&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:160}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;So,&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;what’s&lt;/span&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt; the role all about?&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559738&amp;quot;:280,&amp;quot;335559739&amp;quot;:140}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;How will you make an impact?&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559738&amp;quot;:280,&amp;quot;335559739&amp;quot;:140}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;•&quot; data-font=&quot;&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:504,&amp;quot;335559991&amp;quot;:288,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;•&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Build full-stack prototypes of new AI capabilities end to end, shipping a first version in days and learning from real use&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;Have you got what it takes?&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559738&amp;quot;:280,&amp;quot;335559739&amp;quot;:140}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;•&quot; data-font=&quot;&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:504,&amp;quot;335559991&amp;quot;:288,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;•&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;8&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Have 4+ years building full-stack software, including things you started from nothing. We weigh what you&#39;ve shipped more than years on a CV&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 2&quot;&gt;You will have an advantage if you also have:&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559738&amp;quot;:280,&amp;quot;335559739&amp;quot;:140}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;•&quot; data-font=&quot;&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:504,&amp;quot;335559991&amp;quot;:288,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;•&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;hybridMultilevel&amp;quot;}&quot; data-aria-posinset=&quot;15&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A strong eye for UX/UI: you can make a prototype feel like a product, and you notice when one lacks that eye&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;335559739&amp;quot;:100}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p data-ccp-border-top=&quot;0px none &quot; data-ccp-padding-top=&quot;0px&quot; data-ccp-border-bottom=&quot;0px none &quot; data-ccp-padding-bottom=&quot;0px&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-ccp-border-top=&quot;0px none &quot; data-ccp-padding-top=&quot;0px&quot; data-ccp-border-bottom=&quot;0px none &quot; data-ccp-padding-bottom=&quot;0px&quot;&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Enjoy NICE-FLEX! &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240,&amp;quot;335572083&amp;quot;:0,&amp;quot;335572084&amp;quot;:0,&amp;quot;335572085&amp;quot;:4278190080,&amp;quot;469789810&amp;quot;:&amp;quot;nil&amp;quot;}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;Requisition ID: 11563&lt;br&gt;Reporting into: Manager, Engineering, AI Innovation&lt;br&gt;Role Type: Individual Contributor&lt;/p&gt;\n&lt;p&gt;#LI Hybrid&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;About NiCE &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 4053783101,
+          "name": "CX - Agentic Experience Automation",
+          "child_ids": [],
+          "parent_id": 4058412101
+        }
+      ],
+      "offices": [
+        {
+          "id": 4032224101,
+          "name": "Germany - Düsseldorf",
+          "location": "Germany - Düsseldorf",
+          "child_ids": [],
+          "parent_id": 4005104101
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://boards.eu.greenhouse.io/nice/jobs/5034959101?gh_jid=5034959101",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4550061101,
+      "location": {
+        "name": "Israel - Raanana"
+      },
+      "metadata": "[trimmed: not read by the adapter]",
+      "id": 5034959101,
+      "updated_at": "2026-11-15T07:33:55-05:00",
+      "requisition_id": "11999",
+      "title": "Telephony Network Engineer, Tech Lead",
+      "company_name": "NICE",
+      "first_published": "2026-11-12T08:50:59-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;So, what’s the role all about?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a highly motivated Telephony Communications Engineer to join our team in the role of Technical Scrum Master (TSM) which combines deep technical engineering knowledge in Telephony Systems with leadership characteristics.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;How will you make an impact?&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll be doing as a UC Engineer:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Support R&amp;amp;D by covering the Unified-Communication/Call-Center integrations with our products and taking an active part in the research.&lt;/li&gt;\n&lt;li&gt;Perform planning, design, configuration, implementation, operation, and optimization of lab Unified-Communication technologies.&lt;/li&gt;\n&lt;li&gt;Develop and implement new telephony and Unified-Communication solutions based on a wide variety of different technologies.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll be doing as a Technical Scrum Master (TSM):&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Sprint &amp;amp; Task Management: Manage and prioritize the team&#39;s daily tasks and backlog in alignment with agile sprint methodologies.&lt;/li&gt;\n&lt;li&gt;Roadmap &amp;amp; Delivery: Collaborate directly with Product and R&amp;amp;D managers to build technical roadmap and commit to delivery timelines based on R&amp;amp;D requirements.&lt;/li&gt;\n&lt;li&gt;Cross-Team Synchronization: Communicate and assist development teams locally and internationally to ensure UC Sprint goals meet project deadlines.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Have you got what it takes?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;4+ years of experience in designing, configuring, and troubleshooting SIP Trunking, SBCs, and Voice gateways.&lt;/li&gt;\n&lt;li&gt;Experience with Cisco Collaboration technologies, including Unified-Communication, Call-Center, and CUBE.&lt;/li&gt;\n&lt;li&gt;Knowledge and understanding of telephony/Unified-Communication protocols (H323, SIP) and codecs (G729, G711, and others).&lt;/li&gt;\n&lt;li&gt;Computer Systems (4 years&#39; experience) - Windows (client and server), Linux OS, and managing virtual environment machines (vSphere).&lt;/li&gt;\n&lt;li&gt;Networking (4 years&#39; experience) - Routing, Security (TLS etc.), etc.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You will have an advantage if you also have:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience with session border controllers and applying security on telecom interfaces.&lt;/li&gt;\n&lt;li&gt;Experience with managing Contact Center Infrastructure – ACD, IVR, dialers.&lt;/li&gt;\n&lt;li&gt;Knowledge in Avaya customer engagement solutions.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What’s in it for you?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join an ever-growing, market disrupting, global company where the teams – comprised of the best of the best – work in a fast-paced, collaborative, and creative environment!&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Enjoy NiCE-FLEX!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At NiCE, we work according to the NiCE-FLEX hybrid model, which enables maximum flexibility: 2 days working from the office and 3 days of remote work, each week.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Requisition ID: 11999&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;Reporting into: Director, Engineering, Recording, CX&lt;br&gt;&lt;/strong&gt;&lt;strong&gt;Role Type: IC&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;About NiCE &lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 4012321101,
+          "name": "CX - R&D Engineering",
+          "child_ids": [],
+          "parent_id": 4012244101
+        }
+      ],
+      "offices": [
+        {
+          "id": 4005087101,
+          "name": "Israel - Raanana",
+          "location": "Israel - Raanana",
+          "child_ids": [],
+          "parent_id": 4005050101
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    }
+  ],
+  "meta": {
+    "total": 5
+  }
+}

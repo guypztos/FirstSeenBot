@@ -58,7 +58,8 @@ Update as soon as the real commands exist.
 - Migrate database: not available yet. Arrives with step 7 of docs/PLAN.md.
 
 ## Current status
-Source survey done (see the appendix in SPEC.md). Steps 0 to 2 of docs/PLAN.md are
-built: skeleton, CI, and the `Posting` model with the Lever adapter. Next is step 3
-(Greenhouse adapter). Follow docs/PLAN.md in order, one step per commit, and confirm
-each step's open decisions (the table in docs/PLAN.md) before building it.
+Source survey done (see the appendix in SPEC.md). Steps 0 to 3 of docs/PLAN.md are
+built: skeleton, CI, the `Posting` model, and the Lever and Greenhouse adapters with
+lookup by system. Next is step 4 (load and validate `sources.yaml`). Follow
+docs/PLAN.md in order, one step per commit, and confirm each step's open decisions
+(the table in docs/PLAN.md) before building it.

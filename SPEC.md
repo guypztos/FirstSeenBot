@@ -114,6 +114,7 @@ change, not new code.
 
 ## Matching rules for the `student` profile (config file, not database, in v1)
 - Student role: "student", "intern" or "סטודנט" in the title, OR commitment equals "Student".
+  Greenhouse has no commitment field, so there a student role is found by title only (D33).
 - Location allowlist: Jerusalem, Tel Aviv, Ramat Gan, Givatayim, Petah Tikva, Herzliya,
   Ra'anana, Kfar Saba, Netanya, and nearby. Haifa is reported but marked "far".
 - Exclude list for titles (for example: logistics, operator), editable.

@@ -9,10 +9,10 @@ from datetime import UTC, datetime
 from typing import Final
 
 import httpx
-from pydantic import BaseModel, Field, TypeAdapter, ValidationError
+from pydantic import BaseModel, Field, TypeAdapter
 
-from firstseen.adapters.base import FetchError
-from firstseen.adapters.text import clean_text, html_to_text
+from firstseen.adapters.http import get_feed, validate_feed
+from firstseen.adapters.text import clean_text, html_to_text, redact_contacts
 from firstseen.domain import Company, Posting, System
 
 _HOSTS: Final = {
@@ -77,33 +77,14 @@ class LeverAdapter:
             # A wiring bug, not a feed failure, so it is not a FetchError.
             raise ValueError(f"LeverAdapter cannot fetch a {company.system} company")
 
-        try:
-            response = await self._client.get(
-                f"{host}/v0/postings/{company.slug}",
-                params={"mode": "json"},
-                headers={"User-Agent": self._user_agent},
-            )
-        except httpx.HTTPError as exc:  # connection refused, DNS failure, timeout
-            # "raise ... from exc" keeps the original error as __cause__, like
-            # passing the cause to a Java exception's constructor.
-            raise FetchError(f"{company.slug}: request failed: {exc!r}") from exc
-
-        # httpx does not follow redirects by default, so a 3xx also ends up here.
-        if response.status_code != 200:
-            raise FetchError(f"{company.slug}: HTTP {response.status_code}")
-
-        try:
-            # validate_json parses and validates in one pass, so invalid JSON and a
-            # wrong shape both arrive as ValidationError.
-            raw_postings = _FEED.validate_json(response.content)
-        except ValidationError as exc:
-            # include_input=False keeps the employer's text out of the error message.
-            first = exc.errors(include_input=False)[0]
-            raise FetchError(
-                f"{company.slug}: unexpected response: {exc.error_count()} error(s), "
-                f"first {first['type']} at {first['loc']}"
-            ) from exc
-
+        content = await get_feed(
+            self._client,
+            f"{host}/v0/postings/{company.slug}",
+            params={"mode": "json"},
+            user_agent=self._user_agent,
+            slug=company.slug,
+        )
+        raw_postings = validate_feed(_FEED, content, slug=company.slug)
         return [_to_posting(raw) for raw in raw_postings]
 
 
@@ -125,7 +106,8 @@ def _to_posting(raw: _LeverPosting) -> Posting:
         # hostedUrl is the employer's own posting page, the link an alert shows.
         url=raw.hosted_url,
         created_at=created_at,
-        description_text=_description_text(raw),
+        # Recruiters' emails and phone numbers are never stored (SPEC.md, D11).
+        description_text=redact_contacts(_description_text(raw)),
     )
 
 

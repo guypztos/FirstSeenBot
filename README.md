@@ -13,9 +13,9 @@ posting.
 
 ## Status
 
-The service answers `GET /health` and nothing else yet. The Lever adapter can fetch
-and normalise a board, but nothing calls it yet: no feed is polled and no message
-is sent.
+The service answers `GET /health` and nothing else yet. The Lever and Greenhouse
+adapters can fetch and normalise a board, but nothing calls them yet: no feed is
+polled and no message is sent.
 
 ## Requirements
 

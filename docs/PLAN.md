@@ -10,7 +10,7 @@ in [SPEC.md](../SPEC.md). Decisions already made are in [DECISIONS.md](DECISIONS
 | x | 0 | Skeleton: packaging, quality gates, local Postgres, `/health` | `/health` returns 200 |
 | x | 1 | CI: GitHub Actions runs `make check` on push | first green run after a push |
 | x | 2 | `Posting` model, Lever adapter (global and EU hosts), HTML list items to plain text. One approved request to capture the Mobileye fixture | field mapping, EU host chosen, User-Agent sent, list items become lines, HTML entities decoded, non-200, bad JSON, wrong shape and network errors raise `FetchError` |
-|   | 3 | Greenhouse adapter, reusing the step 2 HTML helper for its `content` field, adapter lookup by system. One approved request for one board | same set, plus the HTML in `content` becomes lines |
+| x | 3 | Greenhouse adapter, reusing the step 2 HTML helper for its `content` field, adapter lookup by system, emails and phone numbers removed from descriptions. One approved request for one board | same set, plus the escaped HTML in `content` becomes lines, `meta.total` checked, contacts redacted, a `System` without an adapter fails mypy |
 |   | 4 | Load and validate `sources.yaml` | real file loads 18 active entries, unknown system and duplicates rejected |
 |   | 5 | `student` profile in `profiles.yaml`, pure matching functions | table-driven: "Full time" with Student in title, Hebrew title, Haifa marked far, "Internal Auditor" not a match, excluded title |
 |   | 6 | Settings and JSON logging | missing secret fails at startup, log line is valid JSON |
@@ -45,7 +45,6 @@ is then recorded in [DECISIONS.md](DECISIONS.md) in the same commit as the code.
 
 | ID | Step | Recommendation | Trade-off and rejected alternative |
 |---|---|---|---|
-| D11 | 3 | Strip emails and phone numbers from descriptions before storing | Recruiter names in free text cannot be detected reliably. Documented as a known limit |
 | D12 | 4 | PyYAML `safe_load`, then validate with a pydantic model | Rejected switching to TOML (parser is built in) because the spec and the file are YAML |
 | D13 | 5 | Whole-word match for English keywords, substring for Hebrew; a posting with several locations matches if any is in range; unknown location alerts with "location unclear" | More alerts to judge by hand, fewer missed roles. The owner supplies the "and nearby" towns |
 | D14 | 7 | psycopg 3 as the driver | One driver for the async app and for Alembic, and one setting makes it work with Neon's pooled URL. Rejected asyncpg: faster and the tutorial default, but needs an async Alembic setup and two workarounds for the pooler |
@@ -67,3 +66,5 @@ is then recorded in [DECISIONS.md](DECISIONS.md) in the same commit as the code.
 4. "Stop polling a refusing source" needs stored state the data model does not name (D19).
 5. The local `.env` holds `PROD_DATABASE_URL` and `PROD_DATABASE_URL_DIRECT`. The app reads
    `DATABASE_URL` (local Postgres); the `PROD_` values are for deploys and migrations only.
+6. Greenhouse location names are free text in each company's own spelling. NICE writes
+   "Israel - Raanana", without the apostrophe of the spec's "Ra'anana" (D13, D33).

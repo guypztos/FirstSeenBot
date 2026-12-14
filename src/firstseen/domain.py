@@ -51,4 +51,5 @@ class Posting:
     commitment: str | None
     url: str
     created_at: datetime | None
+    # Adapters remove emails and phone numbers before building a Posting (D11).
     description_text: str
